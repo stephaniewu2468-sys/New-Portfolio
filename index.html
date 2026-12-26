@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Home · Stephanie Wu</title>
+  <meta name="description" content="Stephanie Wu is a marketing student, researcher, and creative professional working in branding, digital design, and education-policy research." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Libre+Franklin:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="container">
+      <nav class="nav" aria-label="Primary">
+        <a class="nav__brand" href="index.html">Stephanie Wu</a>
+        <button class="nav__toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-links">
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="nav__links" id="nav-links">
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="work.html">Work</a></li>
+          <li><a href="research.html">Research</a></li>
+          <li><a href="resume.html">Résumé</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="section">
+      <div class="container">
+        <div class="hero__grid">
+          <div class="reveal">
+            <p class="eyebrow">Marketing · Research · Design</p>
+            <h1>Stephanie <em>Wu</em></h1>
+            <p class="lede">What if we approached education policy the way we approach markets — with strategy, data, and a deep understanding of people?</p>
+            <div class="hero__cta">
+              <a class="btn btn--primary" href="work.html">View work</a>
+              <a class="btn btn--outline" href="about.html">About me</a>
+            </div>
+          </div>
+          <div class="reveal">
+            <!-- IMAGE: your conference portrait → images/portrait-hero.png -->
+            <img class="hero__photo" src="images/portrait-hero.png" alt="Stephanie Wu presenting research at a conference"
+                 onerror="this.style.visibility='hidden'" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="hairline container" />
+
+    <!-- FEATURED WORK -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Selected Work</p>
+          <h2>Featured projects</h2>
+          <p class="lede">A mix of brand strategy, illustration, and applied research — spanning coursework, freelance client work, and independent study.</p>
+        </div>
+        <div class="grid work-grid" style="margin-top:48px;">
+          <a class="card card--large reveal" href="work.html">
+            <div class="card__media"><img src="images/projects/illustrator.jpg" alt="Adobe Illustrator artwork" loading="lazy" onerror="this.closest('.card__media').style.display='none'"></div>
+            <div class="card__body">
+              <div class="tags"><span class="tag">Digital Design</span></div>
+              <h3>Illustration &amp; Graphic Design</h3>
+              <p class="muted">A collection of illustration and design work made in Adobe Illustrator, with a strong focus on composition and visual storytelling.</p>
+              <span class="card__view">View work →</span>
+            </div>
+          </a>
+          <a class="card reveal" href="work.html">
+            <div class="card__media"><img src="images/projects/educationedit.jpg" alt="EducationEdit campaign" loading="lazy" onerror="this.closest('.card__media').style.display='none'"></div>
+            <div class="card__body">
+              <div class="tags"><span class="tag">Marketing &amp; Business</span></div>
+              <h3>EducationEdit</h3>
+              <p class="muted">A social media campaign built to spark student-centered conversations about modern education.</p>
+              <span class="card__view">View work →</span>
+            </div>
+          </a>
+          <a class="card reveal" href="work.html">
+            <div class="card__media"><img src="images/projects/aim-coach-consult.jpg" alt="AIM Coach & Consult brand work" loading="lazy" onerror="this.closest('.card__media').style.display='none'"></div>
+            <div class="card__body">
+              <div class="tags"><span class="tag">Marketing &amp; Business</span></div>
+              <h3>AIM Coach &amp; Consult</h3>
+              <p class="muted">Brand and marketing materials created during a design apprenticeship that grew into an ongoing freelance role.</p>
+              <span class="card__view">View work →</span>
+            </div>
+          </a>
+        </div>
+        <div style="margin-top:40px;">
+          <a class="btn btn--outline" href="work.html">See all projects →</a>
+        </div>
+      </div>
+    </section>
+
+    <hr class="hairline container" />
+
+    <!-- HOW I THINK -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">How I Think</p>
+          <h2>What working with me looks like</h2>
+        </div>
+        <div class="think-grid" style="margin-top:40px;">
+          <div class="think-card reveal">
+            <h3>Research Before Strategy</h3>
+            <p class="quote">"I read everything before I decide anything."</p>
+          </div>
+          <div class="think-card reveal">
+            <h3>Options, Not Just an Answer</h3>
+            <p class="quote">"I usually have three ideas before I have one."</p>
+          </div>
+          <div class="think-card reveal">
+            <h3>If I Said I'd Do It, I'll Do It</h3>
+            <p class="quote">"I don't like leaving things half-finished."</p>
+          </div>
+        </div>
+        <div style="margin-top:40px;">
+          <a class="btn btn--outline" href="about.html">More about how I work →</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <p class="footer__brand">Stephanie Wu</p>
+          <p class="muted" style="max-width:34ch;">Marketing student, researcher, and creative. Open to collaboration and new opportunities.</p>
+        </div>
+        <div>
+          <p class="footer__col-title">Site</p>
+          <ul class="footer__nav">
+            <li><a href="about.html">About</a></li>
+            <li><a href="work.html">Work</a></li>
+            <li><a href="research.html">Research</a></li>
+            <li><a href="resume.html">Résumé</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer__col-title">Connect</p>
+          <ul class="footer__nav">
+            <li><a href="https://www.linkedin.com/in/stephanie-wu-b5502b32b" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+            <li><a href="mailto:stephaniewu.ny@gmail.com">stephaniewu.ny@gmail.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <hr class="hairline" />
+      <p class="footer__fine">© <span id="year"></span> Stephanie Wu. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
